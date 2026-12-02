@@ -4,3 +4,4 @@ scipy
 numpy
 statsmodels
 Flask
+kagglehub
