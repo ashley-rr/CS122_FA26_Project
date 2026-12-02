@@ -45,3 +45,10 @@ After preprocessing, the data will be stored into a .csv file, and uploaded to G
   * Statistical Test: One Way ANOVA Test
   * Visualization: Box Plots
 
+## Future Work
+If we were to continue our research, there are multiple aspects to expand upon, including:
+
+Game comparisons across player ratings, time controls, and rated vs. casual play.
+Study of draws and more specific opening variations, including those grouped into "Other".
+Use of confidence intervals and follow-up comparisons between openings, to identify which groups differ.
+Examination of independent samples from other platforms (i.e. Chess.com).
